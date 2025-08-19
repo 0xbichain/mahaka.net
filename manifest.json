@@ -1,0 +1,29 @@
+{
+  "name": "MAHAKA PROJECTS - Full Stack Developer & Scripter",
+  "short_name": "MAHAKA PROJECTS",
+  "description": "Full Stack Web Developer, Automation Scripts, Telegram & WhatsApp Bots",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#A8D5BA",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMjQiIGZpbGw9IiNBOEQ1QkEiLz4KPHN2ZyB4PSI0OCIgeT0iNDgiIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzEzLjEgMiAxNCAyLjkgMTQgNFYxMEMxNCAxMS4xIDEzLjEgMTIgMTIgMTJIMTBDOC45IDEyIDggMTEuMSA4IDEwVjRDOCAyLjkgOC45IDIgMTAgMkgxMloiLz4KPHBhdGggZD0iTTE0IDE0VjIwQzE0IDIxLjEgMTMuMSAyMiAxMiAyMkgxMEM4LjkgMjIgOCAyMS4xIDggMjBWMTRDOCAxMi45IDguOSAxMiAxMCAxMkgxMkMxMy4xIDEyIDE0IDEyLjkgMTQgMTRaIi8+CjxwYXRoIGQ9Ik0yMCAxMkgyMkMyMy4xIDEyIDI0IDEyLjkgMjQgMTRWMjBDMjQgMjEuMSAyMy4xIDIyIDIyIDIySDIwQzE4LjkgMjIgMTggMjEuMSAxOCAyMFYxNEMxOCAxMi45IDE4LjkgMTIgMjAgMTJaIi8+CjxwYXRoIGQ9Ik0yIDIxMkg0QzUuMSAyMTIgNiAyMTIuOSA2IDIxNFYyMEM2IDE4LjkgNS4xIDE4IDQgMThIMkMwLjkgMTggMCAxOC45IDAgMjBWMjE0QzAgMjE1LjEgMC45IDIxNiAyIDIxNloiLz4KPC9zdmc+Cjwvc3ZnPgo=",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iNjQiIGZpbGw9IiNBOEQ1QkEiLz4KPHN2ZyB4PSIxMjgiIHk9IjEyOCIgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyNTYiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPgo8cGF0aCBkPSJNMTIgMkMxMy4xIDIgMTQgMi45IDE0IDRWMTBDMTQgMTEuMSAxMy4xIDEyIDEyIDEySDEwQzguOSAxMiA4IDExLjEgOCAxMFY0QzggMi45IDguOSAyIDEwIDJIMTJaIi8+CjxwYXRoIGQ9Ik0xNCAxNFYyMEMxNCAyMS4xIDEzLjEgMjIgMTIgMjJIMTBDOC45IDIyIDggMjEuMSA4IDIwVjE0QzggMTIuOSA4LjkgMTIgMTAgMTJIMTJDMzMuMSAxMiAxNCAxMi45IDE0IDE0WiIvPgo8cGF0aCBkPSJNMjAgMTJIMjJDMjMuMSAxMiAyNCAxMi45IDI0IDE0VjIwQzI0IDIxLjEgMjMuMSAyMiAyMiAyMkgyMEMxOC45IDIyIDE4IDIxLjEgMTggMjBWMTRDMTggMTIuOSAxOC45IDEyIDIwIDEyWiIvPgo8cGF0aCBkPSJNMiAyMTJINEM1LjEgMjEyIDYgMjEyLjkgNiAyMTRWMjBDNiAxOC45IDUuMSAxOCA0IDE4SDJDMCA5IDE4IDAgMTggMjBWMjE0QzAgMjE1LjEgMC45IDIxNiAyIDIxNloiLz4KPC9zdmc+Cjwvc3ZnPgo=",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity", "utilities"],
+  "lang": "id",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false
+} 

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAHAKA PROJECTS - Full Stack Developer & Scripter</title>
+    <meta name="description" content="MAHAKA PROJECTS - Full Stack Web Developer, Automation Scripts, Telegram & WhatsApp Bots">
+    
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#A8D5BA">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="MAHAKA PROJECTS">
+    <meta name="msapplication-TileColor" content="#A8D5BA">
+    <meta name="msapplication-config" content="/browserconfig.xml">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="MAHAKA PROJECTS - Full Stack Developer & Scripter">
+    <meta property="og:description" content="Full Stack Web Developer, Automation Scripts, Telegram & WhatsApp Bots">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mahaka.net">
+    <meta property="og:image" content="https://mahaka.net/og-image.png">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MAHAKA PROJECTS - Full Stack Developer & Scripter">
+    <meta name="twitter:description" content="Full Stack Web Developer, Automation Scripts, Telegram & WhatsApp Bots">
+    <meta name="twitter:image" content="https://mahaka.net/og-image.png">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iI0E4RDVCQSIvPgo8c3ZnIHg9IjgiIHk9IjgiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzEzLjEgMiAxNCAyLjkgMTQgNFYxMEMxNCAxMS4xIDEzLjEgMTIgMTIgMTJIMTBDOC45IDEyIDggMTEuMSA4IDEwVjRDOCAyLjkgOC45IDIgMTAgMkgxMloiLz4KPHBhdGggZD0iTTE0IDE0VjIwQzE0IDIxLjEgMTMuMSAyMiAxMiAyMkgxMEM4LjkgMjIgOCAyMS4xIDggMjBWMTRDOCAxMi45IDguOSAxMiAxMCAxMkgxMkMxMy4xIDEyIDE0IDEyLjkgMTQgMTRaIi8+CjxwYXRoIGQ9Ik0yMCAxMkgyMkMyMy4xIDEyIDI0IDEyLjkgMjQgMTRWMjBDMjQgMjEuMSAyMy4xIDIyIDIyIDIySDIwQzE4LjkgMjIgMTggMjEuMSAxOCAyMFYxNEMxOCAxMi45IDE4LjkgMTIgMjAgMTJaIi8+CjxwYXRoIGQ9Ik0yIDIxMkg0QzUuMSAyMTIgNiAyMTIuOSA2IDIxNFYyMEM2IDE4LjkgNS4xIDE4IDQgMThIMkMwLjkgMTggMCAxOC45IDAgMjBWMjE0QzAgMjE1LjEgMC45IDIxNiAyIDIxNloiLz4KPC9zdmc+Cjwvc3ZnPgo=">
+    <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgwIiBoZWlnaHQ9IjE4MCIgdmlld0JveD0iMCAwIDE4MCAxODAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxODAiIGhlaWdodD0iMTgwIiByeD0iMjIiIGZpbGw9IiNBOEQ1QkEiLz4KPHN2ZyB4PSI0NSIgeT0iNDUiIHdpZHRoPSI5MCIgaGVpZ2h0PSI5MCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzEzLjEgMiAxNCAyLjkgMTQgNFYxMEMxNCAxMS4xIDEzLjEgMTIgMTIgMTJIMTBDOC45IDEyIDggMTEuMSA4IDEwVjRDOCAyLjkgOC45IDIgMTAgMkgxMloiLz4KPHBhdGggZD0iTTE0IDE0VjIwQzE0IDIxLjEgMTMuMSAyMiAxMiAyMkgxMEM4LjkgMjIgOCAyMS4xIDggMjBWMTRDOCAxMi45IDguOSAxMiAxMCAxMkgxMkMxMy4xIDEyIDE0IDEyLjkgMTQgMTRaIi8+CjxwYXRoIGQ9Ik0yMCAxMkgyMkMyMy4xIDEyIDI0IDEyLjkgMjQgMTRWMjBDMjQgMjEuMSAyMy4xIDIyIDIyIDIySDIwQzE4LjkgMjIgMTggMjEuMSAxOCAyMFYxNEMxOCAxMi45IDE4LjkgMTIgMjAgMTJaIi8+CjxwYXRoIGQ9Ik0yIDIxMkg0QzUuMSAyMTIgNiAyMTIuOSA2IDIxNFYyMEM2IDE4LjkgNS4xIDE4IDQgMThIMkMwLjkgMTggMCAxOC45IDAgMjBWMjE0QzAgMjE1LjEgMC45IDIxNiAyIDIxNloiLz4KPC9zdmc+Cjwvc3ZnPgo=">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MAHAKA PROJECTS</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Beranda</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">Layanan</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Proyek</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Kontak</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Selamat Datang di
+                    <span class="gradient-text">MAHAKA PROJECTS</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Full Stack Web Developer & Scripter yang mengkhususkan diri dalam pembuatan website, 
+                    automation scripts, dan bot Telegram & WhatsApp
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+                    <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="neumorphic-card">
+                    <i class="fas fa-code"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Layanan Saya</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Pembuatan website modern, responsive, dan user-friendly dengan teknologi terbaru</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Automation Scripts</h3>
+                    <p>Script automation untuk mengoptimalkan workflow dan meningkatkan produktivitas</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fab fa-telegram"></i>
+                    </div>
+                    <h3>Telegram Bots</h3>
+                    <p>Bot Telegram custom untuk berbagai kebutuhan bisnis dan personal</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp Bots</h3>
+                    <p>Bot WhatsApp untuk customer service, marketing, dan otomatisasi pesan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Proyek Terbaru</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Website e-commerce modern dengan sistem pembayaran terintegrasi</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Dashboard Analytics</h3>
+                        <p>Dashboard real-time untuk monitoring data dan analytics</p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Customer Service Bot</h3>
+                        <p>Bot Telegram untuk customer service otomatis</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Telegram API</span>
+                            <span class="tag">AI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills">
+        <div class="container">
+            <h2 class="section-title">Teknologi & Tools</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">HTML5</span>
+                        <span class="skill-item">CSS3</span>
+                        <span class="skill-item">JavaScript</span>
+                        <span class="skill-item">React</span>
+                        <span class="skill-item">Vue.js</span>
+                        <span class="skill-item">Tailwind CSS</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Node.js</span>
+                        <span class="skill-item">Python</span>
+                        <span class="skill-item">PHP</span>
+                        <span class="skill-item">Express.js</span>
+                        <span class="skill-item">Flask</span>
+                        <span class="skill-item">Laravel</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Database</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">MySQL</span>
+                        <span class="skill-item">PostgreSQL</span>
+                        <span class="skill-item">MongoDB</span>
+                        <span class="skill-item">Redis</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Automation & Bots</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Telegram API</span>
+                        <span class="skill-item">WhatsApp API</span>
+                        <span class="skill-item">Selenium</span>
+                        <span class="skill-item">Puppeteer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Hubungi Saya</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>dev@mahaka.net</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-telegram"></i>
+                        </div>
+                        <div>
+                            <h3>Telegram</h3>
+                            <p>@n008_1</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>MAHAKA PROJECTS</h3>
+                    <p>Full Stack Developer & Scripter</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Beranda</a>
+                    <a href="#services">Layanan</a>
+                    <a href="#projects">Proyek</a>
+                    <a href="#contact">Kontak</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="https://t.me/n008_1"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MAHAKA PROJECTS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
